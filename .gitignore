@@ -1,0 +1,22 @@
+# 构建产物
+build/bin/
+*.exe
+
+# 配置文件（含 API Key）
+config.json
+
+# 题库数据
+answer_bank.json
+answer_bank.json.bak
+
+# Claude Code 本地配置
+.claude/
+
+# 临时/备份文件
+*.bak
+build/ChatGPT.png
+build/app.jpeg
+build/windows/icon.ico111
+
+# 独立页面
+bank_editor.html
